@@ -1,0 +1,12 @@
+{
+  "project_name": "vijisrini",
+  "category": "Website",
+  "db_type": "Postgres",
+  "files_generated": "estimated 50+",
+  "next_steps": [
+    "Extract ZIP file (if needed)",
+    "Run Stage 6: Environment Setup & Finalization (automated)",
+    "Use Preview button to launch the application",
+    "Application will be available at http://localhost:8502"
+  ]
+}

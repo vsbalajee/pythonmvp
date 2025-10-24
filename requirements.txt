@@ -1,0 +1,5 @@
+streamlit>=1.28.0
+toml>=0.10.2
+psycopg2-binary>=2.9.9
+supabase>=2.0.0
+faker>=20.0.0

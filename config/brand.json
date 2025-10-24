@@ -1,0 +1,26 @@
+{
+  "company_name": "vijisrini",
+  "company_slug": "vijisrini",
+  "logo": "kag tiles.png",
+  "locale": "en_IN",
+  "currency": "INR",
+  "timezone": "Asia/Kolkata",
+  "theme": {
+    "primary": "#0D47A1",
+    "secondary": "#263238",
+    "background": "#0B0F1A",
+    "text": "#E0E0E0",
+    "button_primary": {
+      "bg": "#0D47A1",
+      "text": "#FFFFFF"
+    },
+    "button_secondary": {
+      "bg": "#37474F",
+      "text": "#FFFFFF"
+    },
+    "typography": {
+      "font_family": "Inter",
+      "base_size_px": 14
+    }
+  }
+}

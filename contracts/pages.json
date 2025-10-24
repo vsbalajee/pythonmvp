@@ -1,0 +1,157 @@
+{
+  "version": "1.0",
+  "generated_by": "vibe_platform",
+  "pages": [
+    {
+      "name": "Home",
+      "type": "landing",
+      "entity": "",
+      "actions": [],
+      "route": "home"
+    },
+    {
+      "name": "Services",
+      "type": "list",
+      "entity": "Service",
+      "actions": [],
+      "route": "services",
+      "features": [
+        "search",
+        "filter",
+        "pagination"
+      ]
+    },
+    {
+      "name": "ServiceDetail",
+      "type": "detail",
+      "entity": "Service",
+      "actions": [
+        "request_quote"
+      ],
+      "route": "servicedetail",
+      "features": [
+        "view",
+        "edit",
+        "delete"
+      ]
+    },
+    {
+      "name": "Advisories",
+      "type": "list",
+      "entity": "Advisory",
+      "actions": [],
+      "route": "advisories",
+      "features": [
+        "search",
+        "filter",
+        "pagination"
+      ]
+    },
+    {
+      "name": "AdvisoryDetail",
+      "type": "detail",
+      "entity": "Advisory",
+      "actions": [
+        "publish",
+        "archive"
+      ],
+      "route": "advisorydetail",
+      "features": [
+        "view",
+        "edit",
+        "delete"
+      ]
+    },
+    {
+      "name": "Blog",
+      "type": "list",
+      "entity": "BlogPost",
+      "actions": [],
+      "route": "blog",
+      "features": [
+        "search",
+        "filter",
+        "pagination"
+      ]
+    },
+    {
+      "name": "BlogDetail",
+      "type": "detail",
+      "entity": "BlogPost",
+      "actions": [
+        "publish",
+        "archive"
+      ],
+      "route": "blogdetail",
+      "features": [
+        "view",
+        "edit",
+        "delete"
+      ]
+    },
+    {
+      "name": "CaseStudies",
+      "type": "list",
+      "entity": "CaseStudy",
+      "actions": [],
+      "route": "casestudies",
+      "features": [
+        "search",
+        "filter",
+        "pagination"
+      ]
+    },
+    {
+      "name": "CaseStudyDetail",
+      "type": "detail",
+      "entity": "CaseStudy",
+      "actions": [],
+      "route": "casestudydetail",
+      "features": [
+        "view",
+        "edit",
+        "delete"
+      ]
+    },
+    {
+      "name": "Contact",
+      "type": "form",
+      "entity": "Lead",
+      "actions": [
+        "submit"
+      ],
+      "route": "contact",
+      "features": [
+        "create",
+        "validate"
+      ]
+    },
+    {
+      "name": "Downloads",
+      "type": "list",
+      "entity": "AssetDownload",
+      "actions": [
+        "download"
+      ],
+      "route": "downloads",
+      "features": [
+        "search",
+        "filter",
+        "pagination"
+      ]
+    },
+    {
+      "name": "Subscribe",
+      "type": "form",
+      "entity": "Subscriber",
+      "actions": [
+        "subscribe"
+      ],
+      "route": "subscribe",
+      "features": [
+        "create",
+        "validate"
+      ]
+    }
+  ]
+}
